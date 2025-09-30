@@ -1,0 +1,51 @@
+{
+  "name": "discord-js",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "test": "jest",
+    "start": "node --experimental-modules ./src/bot.mjs",
+    "deploy-local": "node ./node_modules/bot-commons-utils/src/yarn-scripts/deploy-commands-locally.mjs .",
+    "deploy-global": "node ./node_modules/bot-commons-utils/src/yarn-scripts/deploy-commands-globally.mjs .",
+    "remove-local": "node ./node_modules/bot-commons-utils/src/yarn-scripts/remove-commands-locally.mjs",
+    "remove-global": "node ./node_modules/bot-commons-utils/src/yarn-scripts/remove-commands-globally.mjs",
+    "dev": "nodemon ./src/bot.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bot-commons-birthdays": "https://gitlab.com/bot-commons/bot-commons-birthdays.git",
+    "bot-commons-brain-export": "https://gitlab.com/bot-commons/bot-commons-brain-export.git",
+    "bot-commons-react-role": "https://gitlab.com/bot-commons/bot-commons-react-role.git",
+    "bot-commons-temperature-convert": "https://gitlab.com/bot-commons/bot-commons-temperature-convert.git",
+    "bot-commons-utils": "https://gitlab.com/bot-commons/bot-commons-utils.git",
+    "discord.js": "^14.6.0",
+    "dotenv": "^8.2.0",
+    "lodash": "^4.17.21",
+    "node-cron": "^3.0.2"
+  },
+  "eslintConfig": {
+    "rules": {
+      "camelcase": 0,
+      "semi": 0,
+      "operator-linebreak": 0,
+      "no-multiple-empty-lines": 0,
+      "object-curly-spacing": 0,
+      "comma-dangle": 0,
+      "eqeqeq": 0,
+      "quote-props": 0,
+      "space-before-function-paren": 0,
+      "prefer-const": 0
+    }
+  },
+  "devDependencies": {
+    "@babel/core": "^7.21.4",
+    "@babel/preset-env": "^7.21.4",
+    "@testing-library/jest-dom": "^5.16.5",
+    "babel-jest": "^29.5.0",
+    "jest": "^29.5.0",
+    "jest-mock-extended": "^3.0.4"
+  }
+}

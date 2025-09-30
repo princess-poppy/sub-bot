@@ -1,0 +1,9 @@
+{
+  "imports": [
+    "bot-commons-birthdays",
+    "bot-commons-brain-export",
+    "bot-commons-react-role",
+    "bot-commons-temperature-convert",
+    "bot-commons-utils"
+  ]
+}
