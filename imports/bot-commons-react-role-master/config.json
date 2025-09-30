@@ -1,0 +1,11 @@
+{
+  "commands": [
+    "src/commands/addNewRoleToMessage.mjs",
+    "src/commands/addReactRoleToMessage.mjs",
+    "src/commands/addRole.mjs",
+    "src/commands/removeReactRoleFromMessage.mjs"
+  ],
+  "events": [
+    "src/events/interactionCreate.mjs"
+  ]
+}

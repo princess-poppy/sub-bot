@@ -1,0 +1,17 @@
+{
+  "name": "bot-commons-birthdays",
+  "version": "1.5.4",
+  "description": "Common discord-js powered commands to use between my bots.",
+  "author": "betaMFD <beta.mfd@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "repository": "https://gitlab.com/bot-commons/bot-commons-birthdays.git",
+  "peerDependencies": {
+    "discord.js": "^14.0.0 || ^15.0.0"
+  },
+  "dependencies": {
+    "bot-commons-utils": "https://gitlab.com/bot-commons/bot-commons-utils.git",
+    "discord.js": "^14.17.3",
+    "lodash": "^4.17.21"
+  }
+}

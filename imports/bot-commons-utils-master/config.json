@@ -1,0 +1,9 @@
+{
+  "commands": [
+    "src/commands/ping.mjs"
+  ],
+  "events": [
+    "src/events/messageCreate.mjs",
+    "src/events/ready.mjs"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cron": [
+    "src/cron/birthday_cron.mjs"
+  ],
+  "commands": [
+    "src/commands/birthday_add.mjs",
+    "src/commands/birthday_remove.mjs",
+    "src/commands/birthday_list.mjs",
+    "src/commands/birthday_today.mjs"
+  ],
+  "env": [
+    "BIRTHDAY_CHANNEL_ID"
+  ]
+}

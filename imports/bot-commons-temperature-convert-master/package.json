@@ -1,0 +1,12 @@
+{
+  "name": "bot-commons-temperature-convert",
+  "version": "1.0.0",
+  "description": "Commong Discord-js powered script to use between my bots",
+  "author": "betaMFD <beta.mfd@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "repository": "https://gitlab.com/betaMFD/bot-commons-temperature-convert.git",
+  "peerDependencies": {
+    "discord.js": "^14.0.0 || ^15.0.0"
+  }
+}
